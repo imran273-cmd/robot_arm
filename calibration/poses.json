@@ -1,0 +1,17 @@
+{
+  "validated_on_hardware": false,
+  "limits": [[60,120],[60,120],[60,120],[60,120]],
+  "poses": {
+    "HOME": [null,null,null,null],
+    "APPROACH": [null,null,null,null],
+    "PICK_OPEN": [null,null,null,null],
+    "PICK_CLOSED": [null,null,null,null],
+    "LIFT": [null,null,null,null],
+    "PASS_ABOVE": [null,null,null,null],
+    "PASS_RELEASE": [null,null,null,null],
+    "PASS_RETREAT": [null,null,null,null],
+    "REJECT_ABOVE": [null,null,null,null],
+    "REJECT_RELEASE": [null,null,null,null],
+    "REJECT_RETREAT": [null,null,null,null]
+  }
+}
